@@ -6,4 +6,4 @@ You may obtain a copy of the License at [http://www.apache.org/licenses/LICENSE-
 
 # See also
 
-* [VO LifeCycle download page](http://vo-lifecycle.github.io/vo-lifecycle-core/)
+* [VO LifeCycle download page](http://vo-lifecycle.github.io/vo-lifecycle-ui/)
